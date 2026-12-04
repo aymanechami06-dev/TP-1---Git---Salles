@@ -22,7 +22,7 @@ git config --global --get user.name
 
 J'ai vérifié que Git était installé, puis j'ai configuré mon nom et mon adresse e-mail. Ces informations permettent d'identifier l'auteur des commits.
 
-![Étape 1](tp-git%20salles/captures/01-etape-1.png)
+![Étape 1](captures/01-etape-1.png)
 
 ---
 
@@ -43,7 +43,7 @@ git log --oneline -3
 
 J'ai initialisé le dépôt sur la branche `main`. La commande `git add` prépare les fichiers à enregistrer, `git commit` crée une version dans l'historique et `git log` affiche les commits.
 
-![Étape 2](tp-git%20salles/captures/02-etape-2.png)
+![Étape 2](captures/02-etape-2.png)
 
 ---
 
@@ -70,7 +70,7 @@ git status
 
 `git status` indique les fichiers modifiés. `git diff` affiche les changements qui ne sont pas encore préparés. Après `git add`, `git diff --staged` affiche les changements prêts à être enregistrés. Le commit sauvegarde cette nouvelle version.
 
-![Étape 3](tp-git%20salles/captures/03-etape-3.png)
+![Étape 3](captures/03-etape-3.png)
 
 ---
 
@@ -93,7 +93,7 @@ git status
 
 J'ai créé la branche `feature/message-email` et modifié le message de confirmation pour l'e-mail. Sur `main`, le message a été modifié pour le SMS. Comme les deux branches ont changé la même ligne de `message.txt`, Git a signalé un conflit pendant la fusion.
 
-![Conflit](tp-git%20salles/captures/04a-conflit.png)
+![Conflit](captures/04a-conflit.png)
 
 Pour résoudre le conflit, j'ai modifié le fichier et conservé le texte suivant :
 
@@ -112,7 +112,7 @@ git log --graph --oneline --all -6
 
 Après la correction, `git add` indique à Git que le conflit est résolu. Le commit termine la fusion. La commande `git log --graph` permet de visualiser l'historique des branches.
 
-![Résolution du conflit](tp-git%20salles/captures/04b-resolution.png)
+![Résolution du conflit](captures/04b-resolution.png)
 
 ---
 
@@ -130,7 +130,7 @@ git push -u origin main
 
 J'ai associé le dépôt local au dépôt GitHub avec le nom `origin`. `git remote -v` permet de vérifier l'adresse du dépôt distant. Enfin, `git push -u origin main` envoie la branche `main` sur GitHub.
 
-![Étape 5](tp-git%20salles/captures/05-etape-5.png)
+![Étape 5](captures/05-etape-5.png)
 
 ---
 
@@ -161,7 +161,7 @@ git push -u origin feature/annulation
 
 J'ai créé une branche séparée pour cette modification, puis je l'ai publiée sur GitHub. La suite consiste à ouvrir une Pull Request de `feature/annulation` vers `main` et à demander à un binôme de relire le changement. La revue permet de vérifier la modification avant sa fusion.
 
-![Étape 6](tp-git%20salles/captures/06-etape-6.png)
+![Étape 6](captures/06-etape-6.png)
 
 **Lien du dépôt GitHub :**  
 https://github.com/aymanechami06-dev/TP-Git-Salles
