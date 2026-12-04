@@ -3,7 +3,7 @@
 **Module : DevOps**  
 **Réalisé par : Aymane Chami**
 
-Dépôt GitHub : https://github.com/aymanechami06-dev/TP-Git-Salles
+Dépôt GitHub : https://github.com/aymanechami06-dev/TP-1---Git---Salles
 
 ---
 
